@@ -45,8 +45,15 @@ As a command, from inside a repository, with `git` and
 [mikefarah's yq](https://github.com/mikefarah/yq) on `PATH` (GitHub's Linux and
 macOS runner images ship both):
 
+Replace `<tag>` in the template below with the tag shown on the
+[latest release page](https://github.com/curlewlabs-com/hosted-runner-lint/releases/latest).
+If the notes have an **Install** section, you can copy the exact command there.
+
 ```sh
-pip install git+https://github.com/curlewlabs-com/hosted-runner-lint@v0.1.2
+pip install 'git+https://github.com/curlewlabs-com/hosted-runner-lint@<tag>'
+```
+
+```sh
 hosted-runner-lint                         # every tracked workflow
 hosted-runner-lint .github/workflows/a.yml # just this one
 ```
