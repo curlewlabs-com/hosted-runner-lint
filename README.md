@@ -45,9 +45,9 @@ As a command, from inside a repository, with `git` and
 [mikefarah's yq](https://github.com/mikefarah/yq) on `PATH` (GitHub's Linux and
 macOS runner images ship both):
 
-Replace `<tag>` in the template below with the tag shown on the
-[latest release page](https://github.com/curlewlabs-com/hosted-runner-lint/releases/latest).
-If the notes have an **Install** section, you can copy the exact command there.
+Copy the exact pip command from the
+[latest release notes](https://github.com/curlewlabs-com/hosted-runner-lint/releases/latest).
+The template below shows where the release tag goes.
 
 ```sh
 pip install 'git+https://github.com/curlewlabs-com/hosted-runner-lint@<tag>'
